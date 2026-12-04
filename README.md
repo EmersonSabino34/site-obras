@@ -93,6 +93,18 @@ O cliente abre o orçamento na área de cliente e aceita-o online; a gestão vê
 4. **Obra** — cada orçamento aceite abre uma obra; a equipa atualiza o estado, as datas e publica atualizações que o cliente vê na sua área.
 5. **Histórico** — tudo fica registado, no histórico geral e na ficha de cada cliente.
 
+## Documentos
+
+- 📘 **[Manual do administrador (PDF)](docs/manual/Manual-Administrador-HENPROTRUST.pdf)** — guia passo a passo da gestão: painel, pedidos, criar, enviar, retirar e cancelar orçamentos, obras, clientes, histórico e a sua conta.
+- 📣 **[Kit de marketing (PDF)](docs/marketing/HENPROTRUST-Kit-Marketing.pdf)** — imagens prontas para o Perfil da Empresa no Google e redes sociais, com sugestões de uso. As imagens estão em [docs/marketing/](docs/marketing/).
+
+<table>
+  <tr>
+    <td><img src="docs/marketing/02-foto-de-capa.png" alt="Foto de capa"><br><sub><b>Foto de capa</b></sub></td>
+    <td><img src="docs/marketing/06-orcamentos-gratuitos.png" alt="Orçamentos gratuitos"><br><sub><b>Orçamentos gratuitos</b></sub></td>
+  </tr>
+</table>
+
 ## Tecnologia
 
 | | |
