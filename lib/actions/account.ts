@@ -2,6 +2,7 @@
 
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 
 import { DUMMY_HASH, hashPassword, verifyPassword } from "@/lib/auth/password";
 import {
@@ -26,6 +27,7 @@ import {
 import { formatMoney } from "@/lib/format";
 import { getDictionary } from "@/lib/i18n";
 import { hasLocale, type Locale } from "@/lib/locales";
+import { notifyNewRequest } from "@/lib/notify";
 import {
   fieldErrors,
   formValues,
@@ -143,6 +145,8 @@ export async function createRequestAction(_prev: FormState, formData: FormData):
     entityId: id,
     details: parsed.data.service + (parsed.data.location ? ` · ${parsed.data.location}` : ""),
   });
+  // Email the business once the client has their answer, so it never slows them down.
+  after(() => notifyNewRequest(id, user.id, parsed.data));
   redirect(`/${lang}/conta?pedido=enviado`);
 }
 
