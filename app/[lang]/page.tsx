@@ -62,7 +62,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <Process dict={dict} />
         <Area dict={dict} />
         <QuoteCta dict={dict} />
-        <Contact dict={dict} />
+        <Contact lang={lang} dict={dict} />
       </main>
       <Footer lang={lang} dict={dict} />
       <FloatingWhatsApp

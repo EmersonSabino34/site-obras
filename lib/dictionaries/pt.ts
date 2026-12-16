@@ -242,9 +242,14 @@ export const pt = {
   form: {
     title: "Pedido de orçamento",
     subtitle:
-      "Preencha os dados e envie o pedido diretamente para o nosso WhatsApp.",
+      "Preencha os dados e envie o pedido por WhatsApp ou por email. Não precisa de criar conta.",
     name: "Nome",
     namePlaceholder: "O seu nome",
+    phone: "Telefone",
+    phonePlaceholder: "Ex.: 912 345 678",
+    email: "Email",
+    emailPlaceholder: "nome@exemplo.pt",
+    optional: "opcional",
     clientType: "Tipo de cliente",
     clientTypes: [
       "Condomínio",
@@ -266,9 +271,12 @@ export const pt = {
     submitWhatsapp: "Enviar pelo WhatsApp",
     submitEmail: "Enviar por email",
     privacy:
-      "Os dados indicados são usados apenas para responder ao seu pedido e não ficam guardados neste site.",
+      "Ao enviar, por WhatsApp ou por email, a HENPROTRUST recebe estes dados por email. São usados apenas para responder ao seu pedido.",
     messageIntro: "Olá HENPROTRUST! Gostaria de pedir um orçamento.",
-    emailSubject: "Pedido de orçamento",
+    sending: "A enviar…",
+    sent: "Pedido enviado! Vamos entrar em contacto consigo brevemente.",
+    sendError: "Não foi possível enviar o pedido. Tente novamente ou fale connosco pelo WhatsApp.",
+    tooMany: "Já recebemos vários pedidos. Tente novamente mais tarde ou fale connosco pelo WhatsApp.",
   },
   footer: {
     tagline:

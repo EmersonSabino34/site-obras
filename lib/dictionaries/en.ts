@@ -238,9 +238,14 @@ export const en: Dictionary = {
   form: {
     title: "Quote request",
     subtitle:
-      "Fill in your details and send your request straight to our WhatsApp.",
+      "Fill in your details and send your request by WhatsApp or email. No account needed.",
     name: "Name",
     namePlaceholder: "Your name",
+    phone: "Phone",
+    phonePlaceholder: "e.g. +351 912 345 678",
+    email: "Email",
+    emailPlaceholder: "name@example.com",
+    optional: "optional",
     clientType: "Client type",
     clientTypes: [
       "Condominium",
@@ -262,9 +267,12 @@ export const en: Dictionary = {
     submitWhatsapp: "Send via WhatsApp",
     submitEmail: "Send by email",
     privacy:
-      "The details you provide are only used to reply to your request and are not stored on this website.",
+      "When you send the form, by WhatsApp or email, HENPROTRUST receives these details by email. They are only used to reply to your request.",
     messageIntro: "Hello HENPROTRUST! I would like to request a quote.",
-    emailSubject: "Quote request",
+    sending: "Sending…",
+    sent: "Request sent! We will be in touch shortly.",
+    sendError: "We couldn't send your request. Please try again or message us on WhatsApp.",
+    tooMany: "We have already received several requests. Please try again later or message us on WhatsApp.",
   },
   footer: {
     tagline:

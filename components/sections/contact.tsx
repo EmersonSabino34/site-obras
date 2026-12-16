@@ -1,6 +1,7 @@
 import type { ComponentType, ReactNode, SVGProps } from "react";
 
 import type { Dictionary } from "@/lib/i18n";
+import type { Locale } from "@/lib/locales";
 import { site, whatsappLink } from "@/lib/site";
 
 import { ContactForm } from "../contact-form";
@@ -39,7 +40,7 @@ function ContactItem({
 const linkClass =
   "break-words text-lg font-semibold text-navy-900 dark:text-white underline decoration-transparent underline-offset-4 transition-colors hover:text-brand-700 hover:decoration-brand-500";
 
-export function Contact({ dict }: { dict: Dictionary }) {
+export function Contact({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const { contact, form, anchors, services } = dict;
 
   return (
@@ -101,10 +102,11 @@ export function Contact({ dict }: { dict: Dictionary }) {
         </div>
 
         <ContactForm
+          lang={lang}
           labels={form}
           services={services.items.map((item) => item.title)}
+          phoneError={dict.account.errors.phone}
           whatsappNumber={site.whatsappNumber}
-          email={site.email}
         />
       </Container>
     </section>

@@ -109,6 +109,19 @@ export const requestSchema = z.object({
   description: z.string().trim().min(10, "description").max(4000, "tooLong"),
 });
 
+/** Home page form (visitors without an account). */
+export const contactSchema = z.object({
+  name,
+  phone,
+  email: optionalText(254).pipe(z.email("email").nullable()),
+  clientType: optionalText(60),
+  service: optionalText(100),
+  location: optionalText(120),
+  message: z.string().trim().min(1, "required").max(4000, "tooLong"),
+});
+
+export type ContactInput = z.infer<typeof contactSchema>;
+
 // ---- Admin ----
 
 export const adminClientSchema = z.object({

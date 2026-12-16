@@ -10,7 +10,7 @@ const contact = `${site.email} · ${site.phoneDisplay}`;
 export const privacyPolicy: Record<Locale, Policy> = {
   pt: {
     title: "Política de Privacidade",
-    updated: "Última atualização: 24 de novembro de 2026",
+    updated: "Última atualização: 16 de dezembro de 2026",
     intro:
       "Esta política explica que dados pessoais tratamos quando utiliza este site e a área de cliente, para que fins e quais são os seus direitos, nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD).",
     sections: [
@@ -25,7 +25,7 @@ export const privacyPolicy: Record<Locale, Policy> = {
         body: [
           "Dados que nos indica ao criar conta ou ao atualizar os seus dados: nome, email, telemóvel, tipo de cliente, empresa ou condomínio, NIF, localidade e morada.",
           "Informação dos pedidos de orçamento, dos orçamentos, das obras e das respetivas atualizações, bem como o registo das ações na conta (por exemplo, a data em que um orçamento foi aceite) e a data do último acesso.",
-          "O formulário de contacto da página inicial não guarda dados neste site: apenas abre o WhatsApp ou o seu programa de email com a mensagem preenchida.",
+          "Dados do formulário da página inicial: nome, telefone, email (opcional), tipo de cliente, serviço, localidade e descrição do pedido. Ao enviar, por WhatsApp ou por email, estes dados são-nos remetidos por email e não ficam na base de dados do site. Para evitar abusos, guardamos durante cerca de 24 horas um código derivado do endereço IP.",
         ],
       },
       {
@@ -43,13 +43,13 @@ export const privacyPolicy: Record<Locale, Policy> = {
       {
         title: "5. Durante quanto tempo",
         body: [
-          "Conservamos os dados enquanto a conta estiver ativa. Se pedir a eliminação, apagamos os dados, exceto os que tenhamos de conservar por obrigação legal (por exemplo, documentos de faturação, pelo prazo legalmente previsto).",
+          "Conservamos os dados enquanto a conta estiver ativa. Os pedidos recebidos pelo formulário da página inicial são conservados no nosso email pelo tempo necessário para lhes dar resposta e acompanhamento. Se pedir a eliminação, apagamos os dados, exceto os que tenhamos de conservar por obrigação legal (por exemplo, documentos de faturação, pelo prazo legalmente previsto).",
         ],
       },
       {
         title: "6. Partilha de dados",
         body: [
-          "Não vendemos nem cedemos dados pessoais para fins comerciais. Os dados podem ser tratados por prestadores de serviços tecnológicos (alojamento do site e da base de dados) que atuam por nossa conta e com garantias adequadas.",
+          "Não vendemos nem cedemos dados pessoais para fins comerciais. Os dados podem ser tratados por prestadores de serviços tecnológicos (alojamento do site e da base de dados e envio de emails) que atuam por nossa conta e com garantias adequadas.",
         ],
       },
       {
@@ -75,7 +75,7 @@ export const privacyPolicy: Record<Locale, Policy> = {
   },
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 24 November 2026",
+    updated: "Last updated: 16 December 2026",
     intro:
       "This policy explains which personal data we process when you use this website and the client area, for what purposes, and what your rights are under the General Data Protection Regulation (GDPR).",
     sections: [
@@ -90,7 +90,7 @@ export const privacyPolicy: Record<Locale, Policy> = {
         body: [
           "Data you give us when creating an account or updating your details: name, email, mobile phone, client type, company or condominium, tax number, town and address.",
           "Information about your quote requests, quotes, works and their updates, as well as a record of actions in your account (for example, the date a quote was accepted) and the date of your last login.",
-          "The contact form on the home page does not store any data on this website: it only opens WhatsApp or your email program with the message filled in.",
+          "Home page form data: name, phone, email (optional), client type, service, location and request details. When you send it, by WhatsApp or email, these details are emailed to us and are not kept in the website's database. To prevent abuse, we keep a code derived from your IP address for about 24 hours.",
         ],
       },
       {
@@ -108,13 +108,13 @@ export const privacyPolicy: Record<Locale, Policy> = {
       {
         title: "5. How long we keep it",
         body: [
-          "We keep your data while your account is active. If you ask us to delete it, we will do so, except for data we must keep by law (for example, invoicing records, for the legally required period).",
+          "We keep your data while your account is active. Requests received through the home page form are kept in our email for as long as needed to reply and follow up. If you ask us to delete it, we will do so, except for data we must keep by law (for example, invoicing records, for the legally required period).",
         ],
       },
       {
         title: "6. Sharing",
         body: [
-          "We do not sell or share personal data for marketing purposes. Data may be processed by technology providers (website and database hosting) acting on our behalf with appropriate safeguards.",
+          "We do not sell or share personal data for marketing purposes. Data may be processed by technology providers (website and database hosting and email delivery) acting on our behalf with appropriate safeguards.",
         ],
       },
       {
